@@ -5,25 +5,25 @@ It uses a **rule-based decision engine** to map hormonal changes to skincare nee
 
 ---
 
-## 🧠 Overview
+## Overview
 
 The menstrual cycle significantly impacts skin behavior — including oil production, sensitivity, hydration levels, and acne occurrence.  
 CycleGlow translates these biological patterns into **structured, phase-specific skincare recommendations** using a scalable backend architecture.
 
 ---
 
-## ✨ Features
+##  Features
 
-- 🔁 Phase-based skincare recommendations (Menstrual, Follicular, Ovulation, Luteal)
-- ⚙️ Rule-based decision engine for consistent and reliable outputs
-- 🚀 FastAPI backend with clean API architecture
-- 🧩 Modular and scalable backend design
-- 📊 Structured data flow for predictable recommendations
-- ✅ Comprehensive API testing using pytest
+-  Phase-based skincare recommendations (Menstrual, Follicular, Ovulation, Luteal)
+-  Rule-based decision engine for consistent and reliable outputs
+-  FastAPI backend with clean API architecture
+-  Modular and scalable backend design
+-  Structured data flow for predictable recommendations
+-  Comprehensive API testing using pytest
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Backend:** FastAPI, Python  
 - **Database:** MongoDB  
@@ -32,7 +32,7 @@ CycleGlow translates these biological patterns into **structured, phase-specific
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 CycleGlow/
 │── app/
 │ ├── main.py
@@ -49,7 +49,7 @@ CycleGlow/
 
 ---
 
-## ⚙️ How It Works
+##  How It Works
 
 1. User provides cycle phase or relevant input  
 2. System maps input to predefined rules  
@@ -58,7 +58,7 @@ CycleGlow/
 
 ---
 
-## 🔌 API Endpoints (Example)
+##  API Endpoints (Example)
 
 | Method | Endpoint           | Description                           |
 |--------|------------------|---------------------------------------|
@@ -67,7 +67,7 @@ CycleGlow/
 
 ---
 
-## 🧪 Running Locally
+##  Running Locally
 
 ### 1. Clone the repository
 ```bash
